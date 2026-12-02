@@ -19,7 +19,7 @@ Both use the same LarpCode sessions, settings, and providers.
 
 ### Desktop app
 
-1. Open the [Releases page](https://github.com/Tazmyan/LarpCode/releases).
+1. Open the [Releases page](https://github.com/ReiAyanami0/LarpcodeV2/releases).
 2. Download the latest `LarpCode-Setup.exe`.
 3. Run the installer and launch **LarpCode** from the Start Menu or desktop.
 
@@ -38,13 +38,13 @@ you want to verify your download.
 Open PowerShell and run:
 
 ```powershell
-irm https://github.com/Tazmyan/LarpCode/releases/latest/download/install-cli.ps1 | iex
+irm https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/install-cli.ps1 | iex
 ```
 
 Or paste this into Command Prompt:
 
 ```bat
-powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://github.com/Tazmyan/LarpCode/releases/latest/download/install-cli.ps1 | iex"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/install-cli.ps1 | iex"
 ```
 
 The script:
@@ -66,7 +66,7 @@ app, or share OpenCode's data.
 <summary>Install a specific CLI version</summary>
 
 ```powershell
-$install = irm https://github.com/Tazmyan/LarpCode/releases/latest/download/install-cli.ps1
+$install = irm https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/install-cli.ps1
 & ([scriptblock]::Create($install)) -Version 1.0.2
 ```
 

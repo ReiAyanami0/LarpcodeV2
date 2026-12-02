@@ -1,16 +1,16 @@
 # LarpCode CLI installer for Windows.
 #
 # Install or update only the command-line interface (no desktop app):
-#   irm https://github.com/Tazmyan/LarpCode/releases/latest/download/install-cli.ps1 | iex
+#   irm https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/install-cli.ps1 | iex
 #
 # Install a specific release:
-#   & ([scriptblock]::Create((irm https://github.com/Tazmyan/LarpCode/releases/latest/download/install-cli.ps1))) -Version 1.0.2
+#   & ([scriptblock]::Create((irm https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/install-cli.ps1))) -Version 1.0.2
 #
 # Install a local build:
 #   .\install-cli.ps1 -Binary .\packages\cli\dist-cli\cli-windows-x64\bin\opencode.exe
 #
 # Remove the CLI:
-#   & ([scriptblock]::Create((irm https://github.com/Tazmyan/LarpCode/releases/latest/download/install-cli.ps1))) -Uninstall
+#   & ([scriptblock]::Create((irm https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/install-cli.ps1))) -Uninstall
 [CmdletBinding()]
 param(
   [string]$Version,
@@ -21,7 +21,7 @@ param(
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
-$repository = "Tazmyan/LarpCode"
+$repository = "ReiAyanami0/LarpcodeV2"
 $localAppData = [Environment]::GetFolderPath("LocalApplicationData")
 $installRoot = Join-Path $localAppData "Programs\LarpCode CLI"
 $binDir = Join-Path $installRoot "bin"

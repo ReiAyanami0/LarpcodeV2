@@ -15,8 +15,8 @@
 #ifndef AppVersion
   #define AppVersion "1.0.2"
 #endif
-#define AppPublisher  "Tazmyan"
-#define AppURL        "https://github.com/Tazmyan/LarpCode"
+#define AppPublisher  "ReiAyanami0"
+#define AppURL        "https://github.com/ReiAyanami0/LarpcodeV2"
 ; The primary launcher is the direct-launch .vbs (fast path: ~5s to window).
 #define AppExeName        "LarpCode.vbs"
 #define AppIconFile       "desktop-pkg\resources\icons\icon.ico"

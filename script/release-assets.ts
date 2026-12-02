@@ -32,7 +32,7 @@ if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error(`VERSION must be semver-li
 const tag = process.env.LARPCODE_TAG || `v${version}`
 if (tag !== `v${version}`) throw new Error(`LARPCODE_TAG ${tag} does not match VERSION v${version}`)
 
-const repository = process.env.GITHUB_REPOSITORY || "Tazmyan/LarpCode"
+const repository = process.env.GITHUB_REPOSITORY || "ReiAyanami0/LarpcodeV2"
 const updateUrl =
   process.env.LARPCODE_UPDATE_URL || `https://github.com/${repository}/releases/latest/download/LarpCode-Setup.exe`
 if (!updateUrl.startsWith("https://")) throw new Error(`LARPCODE_UPDATE_URL must be https, got ${updateUrl}`)

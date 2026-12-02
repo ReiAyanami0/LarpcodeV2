@@ -222,7 +222,7 @@ export function getConfig() {
         productName: "LarpCode Dev",
         publish: {
           provider: "generic",
-          url: "https://github.com/Tazmyan/LarpCode/releases/latest/download/",
+          url: "https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/",
           channel: "latest",
         },
         deb: { fpm: [...previewCompressionFpm("deb"), metainfoFpm(appId)] },
@@ -241,7 +241,7 @@ export function getConfig() {
         protocols: { name: "LarpCode Beta", schemes: ["opencode"] },
         publish: {
           provider: "generic",
-          url: "https://github.com/Tazmyan/LarpCode/releases/latest/download/",
+          url: "https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/",
           channel: "latest",
         },
         deb: { fpm: [...previewCompressionFpm("deb"), metainfoFpm(appId)] },
@@ -265,7 +265,7 @@ export function getConfig() {
         dmg: { icon: "resources/icons/icon.icns" },
         publish: {
           provider: "generic",
-          url: "https://github.com/Tazmyan/LarpCode/releases/latest/download/",
+          url: "https://github.com/ReiAyanami0/LarpcodeV2/releases/latest/download/",
           channel: "latest",
         },
         deb: { fpm: [metainfoFpm(appId), legacyDesktopEntryFpm] },
