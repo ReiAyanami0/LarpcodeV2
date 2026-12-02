@@ -1,6 +1,27 @@
 # Changelog
 
-Release notes for OpenCode V2, newest first.
+Release notes for LarpCode, newest first. Upstream OpenCode V2 release notes follow
+in [OpenCode V2 upstream changelog](#opencode-v2-upstream-changelog).
+
+## Unreleased
+
+- Removed TLS fingerprint impersonation, Tor/WARP egress rotation, client identity rotation and the
+  "Fresh reset" flow used to work around opencode.ai's free-tier limits.
+- Removed "Auto JB" (jailbreak instructions injected into every model request).
+- Removed the `larpcode reset` and `larpcode settings` commands and the LarpCode settings dialog; the
+  installer no longer bundles Tor or curl-impersonate.
+- Updates, the CLI installer and app links now point at `ReiAyanami0/LarpcodeV2`.
+- Added CI for lint, typecheck and tests on pull requests.
+
+## 1.0.2 — 2026-11-20
+
+- Fixed the Windows background service startup timeout, the theme IPC and the project folder picker.
+
+## 1.0.1 — 2026-11-19
+
+- First public release of the Windows installer and standalone CLI.
+
+# OpenCode V2 upstream changelog
 
 ## v2.3.0 — 2026-11-13
 

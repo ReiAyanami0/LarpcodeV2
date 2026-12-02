@@ -1,28 +1,16 @@
-# Contributing to OpenCode
+# Contributing to LarpCode
 
-The changes most likely to be accepted are:
+LarpCode is a Windows-focused community fork of [OpenCode](https://github.com/anomalyco/opencode).
+Bug reports, fixes and documentation improvements are welcome. Open an
+[issue](https://github.com/ReiAyanami0/LarpcodeV2/issues) before starting larger UI or core changes so
+the approach can be agreed first.
 
-- Bug fixes
-- Additional LSPs and formatters
-- LLM performance improvements
-- Environment-specific fixes
-- Missing standard behavior
-- Documentation improvements
-
-UI and core product features require design review before implementation. If you are unsure whether a change fits, ask a maintainer or choose an issue labeled [`help wanted`](https://github.com/anomalyco/opencode/issues?q=is%3Aissue%20state%3Aopen%20label%3Ahelp-wanted), [`good first issue`](https://github.com/anomalyco/opencode/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22), [`bug`](https://github.com/anomalyco/opencode/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug), or [`perf`](https://github.com/anomalyco/opencode/issues?q=is%3Aopen%20is%3Aissue%20label%3A%22perf%22).
-
-Want to take on an issue? Leave a comment and a maintainer may assign it unless it is already being worked on.
-
-> [!NOTE]
-> PRs that ignore these guardrails will likely be closed.
-
-## Adding Providers
-
-New providers should rarely require OpenCode changes. Add the provider to [models.dev](https://github.com/anomalyco/models.dev) first.
+Changes that belong in OpenCode itself (new providers, LSPs, formatters, core agent behavior) are best sent
+upstream; new providers should be added to [models.dev](https://github.com/anomalyco/models.dev) first.
 
 ## Development
 
-OpenCode requires the Bun version in the `packageManager` field of [`package.json`](./package.json) or newer. From the repository root:
+LarpCode requires the Bun version in the `packageManager` field of [`package.json`](./package.json) or newer. From the repository root:
 
 ```bash
 bun install
@@ -31,7 +19,7 @@ bun dev [directory]
 
 `bun dev` runs the V2 CLI and TUI. Pass a directory to open another project, or `.` to open this repository.
 
-To test a development TUI against your installed OpenCode V2 background service and live sessions:
+To test a development TUI against your installed background service and live sessions:
 
 ```bash
 bun run dev:live [directory]
@@ -75,25 +63,12 @@ Follow the repository [style guide](./AGENTS.md).
 
 ## Pull Requests
 
-### Link Issues When Required
-
-Bug fixes, chores, and tests must reference an existing issue. Documentation, refactor, and feature PRs are exempt from the automated linked-issue check. When required, use `Fixes #123` or `Closes #123` in the PR description.
-
-Before implementing new functionality, open a feature request describing the problem, why it belongs in OpenCode, and your proposed approach if you have one. Wait for design approval before opening the implementation PR.
-
-Base branches on `dev` and complete the provided pull request template.
-
-### Keep It Focused
-
-- Keep PRs small and focused.
-- Explain the problem and why the change fixes it.
-- Check whether the functionality already exists.
-- For UI changes, include before-and-after screenshots or video.
-- For logic changes, explain what you tested and how a reviewer can verify it.
-
-### Keep It Brief
-
-Long, AI-generated PR descriptions and issues may be ignored. Write a short explanation in your own words. If the change cannot be explained briefly, the PR may be too large.
+- Base branches on `main` and keep each PR small and focused.
+- Explain the problem and why the change fixes it, in your own words.
+- For UI changes, include before-and-after screenshots or a short video.
+- For logic changes, say what you tested and how a reviewer can check it.
+- Make sure the CI checks (lint, typecheck, tests) pass.
+- Reference the issue the PR fixes with `Fixes #123` when there is one.
 
 ### Use Conventional Titles
 
@@ -107,6 +82,6 @@ Examples:
 
 ## Issues
 
-Bug reports and feature requests must use their issue templates. Blank issues are not allowed; ask support and how-to questions in the [Discord community](https://discord.gg/opencode).
-
-Automated checks flag missing templates, placeholder text, AI-generated walls of text, and missing meaningful content. You have two hours to correct a flagged issue before it closes automatically. Ask a maintainer if an issue was flagged incorrectly.
+Describe what you expected, what happened instead, and how to reproduce it. Include your LarpCode version
+(`larpcode --version`) and Windows version. Questions are also welcome on the
+[LarpCode Discord](https://discord.gg/CXXxz68BR5).
