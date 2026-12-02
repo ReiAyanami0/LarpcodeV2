@@ -1222,7 +1222,7 @@ function App() {
         name: "docs.open",
         title: "Open docs",
         run: () => {
-          openUrl("https://github.com/Tazmyan/LarpCode#readme").catch(() => {})
+          openUrl("https://github.com/ReiAyanami0/LarpcodeV2#readme").catch(() => {})
           dialog.clear()
         },
         category: "System",

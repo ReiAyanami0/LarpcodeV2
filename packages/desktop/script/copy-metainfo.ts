@@ -29,7 +29,7 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>
   <summary>${summary}</summary>
 
   <developer id="io.github.tazmyan">
-    <name>Tazmyan</name>
+    <name>ReiAyanami0</name>
   </developer>
 
   <description>
@@ -43,13 +43,13 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>
 
   <content_rating type="oars-1.1" />
 
-  <url type="bugtracker">https://github.com/Tazmyan/LarpCode/issues</url>
-  <url type="homepage">https://github.com/Tazmyan/LarpCode</url>
-  <url type="vcs-browser">https://github.com/Tazmyan/LarpCode</url>
+  <url type="bugtracker">https://github.com/ReiAyanami0/LarpcodeV2/issues</url>
+  <url type="homepage">https://github.com/ReiAyanami0/LarpcodeV2</url>
+  <url type="vcs-browser">https://github.com/ReiAyanami0/LarpcodeV2</url>
 
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/Tazmyan/LarpCode/main/packages/web/src/assets/lander/screenshot.png</image>
+      <image>https://raw.githubusercontent.com/ReiAyanami0/LarpcodeV2/main/packages/web/src/assets/lander/screenshot.png</image>
     </screenshot>
   </screenshots>
 </component>

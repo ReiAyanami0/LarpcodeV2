@@ -510,7 +510,7 @@ export const ProjectSettingsExtensions: Component<{
                 kind="skills"
                 empty={projectSkills().length === 0}
                 action={
-                  <ExternalLink class="settings-extension-link" href="https://github.com/Tazmyan/LarpCode#readme">
+                  <ExternalLink class="settings-extension-link" href="https://github.com/ReiAyanami0/LarpcodeV2#readme">
                     {language.t("settings.extensions.addSkills")}
                   </ExternalLink>
                 }
